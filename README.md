@@ -47,12 +47,15 @@ allowing clean exploration of diversification effects.
 
 ## Key findings
 
-> **Note:** The observations below are qualitative takeaways from
-> experimenting with the simulator. They are not computed or exported
-> automatically — outcomes depend heavily on slider settings and random seed.
+> **Note:** Percentages below come from repeated runs of the simulation
+> rules outside the app. The other observations are qualitative takeaways
+> from experimenting with it. None are computed or exported automatically — outcomes depend heavily on slider settings and random seed.
 
-- Fundamentalists outperform in most market conditions — knowing
-  roughly what something is worth beats every other strategy long term
+- Fundamentalists do not usually win. In 200 runs at the default settings,
+  noise traders finished richest in 56% of runs, contrarians in 20%,
+  fundamentalists in 18% and momentum traders in 6%
+- With volatility raised to 4.0, contrarians finished richest most often
+  (55% of 200 runs)
 - Momentum traders lose systematically in mean-reverting markets —
   they buy high and sell low by design
 - Contrarians outperform momentum by doing the opposite —
